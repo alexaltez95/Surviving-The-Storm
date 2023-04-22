@@ -1,0 +1,5 @@
+Changes:
+1) Slightly buffed the chances for Spotting and Hitting with Crossbows. A Crossbow with a x4 Sight is slightly better than a Rifle with x4, and same with x8 (Rifle is still better when other attachments are added)
+2) Slightly buffed Compound Bow. Now it is the same as a Rifle with a x4 sight (without other attachments).
+3) Added the Common Bow to the Hunting table being the worst weapon to hunt.
+4) As the original Bow and Arrow mod was updated and there is a new Addon for it that adds the new feature the Alternative drawing added, now the original mod is the supported one.
