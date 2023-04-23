@@ -5,7 +5,8 @@ function worldSoundsByThunderstorms(x, y, strike, light, rumble)
     print(light)
     print(rumble)
     if strike and rumble then
-        addSound(nil, x, y, 0, 500, 500);
+        print("SandboxVars.SurvivingTheStorm.ThunderSoundRadius: " .. SandboxVars.SurvivingTheStorm.ThunderSoundRadius)
+        addSound(nil, x, y, 0, SandboxVars.SurvivingTheStorm.ThunderSoundRadius, SandboxVars.SurvivingTheStorm.ThunderSoundRadius);
     end
 
 end
