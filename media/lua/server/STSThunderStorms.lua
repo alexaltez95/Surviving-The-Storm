@@ -1,4 +1,4 @@
-function worldSoundsByThunderstorms(x, y, strike, light, rumble)
+function STSworldSoundsByThunderstorms(x, y, strike, light, rumble)
     print("Storm coordinates: " .. x)
     print("Storm coordinates: " .. y)
     if strike and rumble then
@@ -7,4 +7,4 @@ function worldSoundsByThunderstorms(x, y, strike, light, rumble)
 
 end
 
-Events.OnThunderEvent.Add(worldSoundsByThunderstorms)
+Events.OnThunderEvent.Add(STSworldSoundsByThunderstorms)
