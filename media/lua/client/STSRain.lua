@@ -1,5 +1,5 @@
 function STSincreaseClothingWetnessUnderRain(player)
-    print("Logger: running STSincreaseClothingWetnessUnderRain function");
+    --print("Logger: running STSincreaseClothingWetnessUnderRain function");
     local climateManager = getClimateManager();
     local rainIntensity = climateManager:getRainIntensity();
     local windIntensity = climateManager:getWindIntensity();
@@ -25,7 +25,7 @@ function STSincreaseClothingWetnessUnderRain(player)
                 -- Wearing umbrella
                 if umbrellaPrimary or umbrellaSecondary then
                     if wearingPoncho == true then
-                        print("Wearing both Umbrella and Poncho");
+                        --print("Wearing both Umbrella and Poncho");
                         -- Very high protection against rain.
                         if string.find(item:getClothingItemName(), "Poncho") then
                             STSincreaseItemWetnessByRain(item, rainIntensity, windIntensity, 1);
@@ -33,14 +33,14 @@ function STSincreaseClothingWetnessUnderRain(player)
                             STSincreaseItemWetnessByRain(item, rainIntensity, windIntensity, 0);
                         end
                     else
-                        print("Wearing only Umbrella");
+                        --print("Wearing only Umbrella");
                         -- Medium protection against rain, increase wetness.
                         STSincreaseItemWetnessByRain(item, rainIntensity, windIntensity, 0.25);
                     end
                     -- Don't wearing umbrella
                 else
                     if wearingPoncho == true then
-                        print("Wearing only Poncho");
+                        --print("Wearing only Poncho");
                         -- Little protection against rain, slightly increase wetness.
                         -- The Poncho covers most of the wetness for clothes under it.
                         if string.find(item:getClothingItemName(), "Poncho") then
@@ -49,7 +49,7 @@ function STSincreaseClothingWetnessUnderRain(player)
                             STSincreaseItemWetnessByRain(item, rainIntensity, windIntensity, 0.5);
                         end
                     else
-                        print("Neither Umbrella and Poncho are wear");
+                        --print("Neither Umbrella and Poncho are wear");
                         -- No protection against rain, greatly increase wetness.
                         STSincreaseItemWetnessByRain(item, rainIntensity, windIntensity, 3);
                     end
@@ -63,7 +63,7 @@ function STSincreaseClothingWetnessUnderRain(player)
 end
 
 function STSincreaseItemWetnessByRain(item, rainIntensity, windIntensity, extraValue)
-    print("Logger: running STSincreaseItemWetness function");
+    --print("Logger: running STSincreaseItemWetness function");
     local currentWetness = item:getWetness();
     local waterResistance = item:getWaterResistance();
     local windResistance = item:getWindresistance();

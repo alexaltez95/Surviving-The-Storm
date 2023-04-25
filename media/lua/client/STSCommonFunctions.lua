@@ -1,5 +1,5 @@
 function STSincreaseBodyWetnessByItemWetness(player)
-    print("Logger: running STSincreaseBodyWetnessByItemWetness function");
+    --print("Logger: running STSincreaseBodyWetnessByItemWetness function");
     local wornItems = player:getWornItems();
     local wetnessByClothes = 0;
     for i = 0, wornItems:size() - 1 do
@@ -12,7 +12,7 @@ function STSincreaseBodyWetnessByItemWetness(player)
 end
 
 function STSincreaseWetness(player, wetness)
-    print("Logger: running STSincreaseWetness function");
+    --print("Logger: running STSincreaseWetness function");
     local currentWetness = player:getBodyDamage():getWetness();
     player:getBodyDamage():setWetness(currentWetness + wetness);
     if player:getBodyDamage():getWetness() > 100 then
